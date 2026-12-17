@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="موقع لمتابعة المهام والدورات التعليمية مع تنظيم واضح للبطاقات والجدول الزمني">
+    <link rel="stylesheet" href="project.css">
+    <script src="project.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>لوحة متابعة المهام والدورات</h1>
+        <nav>
+            <ul>
+                <li><a href="#hero-home">الرئيسية</a></li>
+                <li><a href="#cards">البطاقات</a></li>
+                <li><a href="#table">الجدول</a></li>
+                <li><a href="#sign-up">التسجيل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+<section  id="hero-home" class="hero-home">
+            <h2>نظّم مهامك وتابع دوراتك خطوة بخطوة</h2>
+            <p>مساحة عملية لمتابعة تقدمك في الدروس والتطبيقات اليومية بوضوح وتنظيم دون تشتت.</p>
+            <button class="btn-hero">ابدأ متابعة مهامك</button>
+    </section>
+
+
+        <section  id="cards" class="cards">
+
+            <h2>بطاقات</h2>
+
+            <article class="card-one">
+    <h3>أساسيات الشبكات المرنة</h3>
+    <p>الوصف: تطبيق توزيع الأعمدة تلقائياً حسب عرض الشاشة مع ضبط المسافات البينية</p>
+    <p>الحالة أو المستوى: مكتملة • متوسط</p>
+            </article>
+
+            <article class="card-two">
+                <h3>نظام المتغيرات والحدود</h3>
+                <p>الوصف: توحيد الألوان والزوايا الدائرية من مكان واحد واستدعاؤها بمرونة في التنسيق.</p>
+                <p>الحالة أو المستوى: قيد التنفيذ • متوسط</p>
+            </article>
+
+            <article class="card-three"> 
+                <h3>جداول البيانات المنظمة</h3>
+                <p>الوصف: تنسيق الصفوف والخلايا بوضوح مع إبراز الزوايا الدائرية ومنع تداخل الحدود.</p>
+                <p>الحالة أو المستوى: قادمة • متوسط</p>
+</article>    
+
+    <article class="card-four">    
+                <h3>النماذج وحقول الإدخال</h3>
+                <p>الوصف: موازنة عرض الحقول النصية مع الحفاظ على الحجم الطبيعي لعناصر الاختيار.</p>
+                <p>الحالة أو المستوى: قادمة • متوسط</p>
+            </article>
+
+        </section>
+
+        <section id="table" class="table">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>المسار</th>
+                        <th>اليوم</th>
+                        <th>المدة</th>
+                        <th>الحالة</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>أساسيات الشبكات المرنة</td>
+                        <td>السبت</td>
+                        <td>90 دقيقة</td>
+                        <td>مكتملة</td>
+                    </tr>
+
+                    <tr>
+                        <td>نظام المتغيرات والحدود</td>
+                        <td>الإثنين</td>
+                        <td>75 دقيقة</td>
+                        <td>قيد التنفيذ</td>
+                    </tr>
+
+                    <tr>
+                        <td>جداول البيانات المنظمة</td>
+                        <td>الأربعاء</td>
+                        <td>60 دقيقة</td>
+                        <td>قادمة</td>
+                    </tr>
+
+                    <tr>
+                        <td>النماذج وحقول الإدخال</td>
+                        <td>الخميس</td>
+                        <td>80 دقيقة</td>
+                        <td>قادمة</td>
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+    </section>
+
+<section id="sign-up" class="sign-up">
+
+            <form>
+                <caption>تسجيل متابعة أو حجز دورة</caption>
+                <p>اختر المسار الذي تعمل عليه الآن وحدد طريقة متابعتك أو استفسارك.</p>
+
+                <label for="name">الاسم الكامل:</label>
+                <input type="text" name="name" id="name" placeholder="اكتب اسمك هنا" required>
+
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" name="email" id="email" placeholder="name@example.com" required>
+
+                <input type="radio" name="follow-up" id="online" value="online" required>
+                <label for="online">متابعة ذاتية أونلاين</label>
+                
+                <input type="radio" name="follow-up" id="in-group" value="in-group" required>
+                <label for="in-group">متابعة ضمن مجموعة دراسية</label>
+                
+                <label for="curse">الدورات والمهام المستهدفة:</label>
+                
+                <input type="checkbox" name="curse" id="wifi" value="wifi">
+                <label for="wifi">أساسيات الشبكات المرنة</label>
+                
+                <input type="checkbox" name="curse" id="var" value="var">
+                <label for="var">نظام المتغيرات والحدود</label>
+                
+                <input type="checkbox" name="curse" id="data" value="data">
+                <label for="data">جداول البيانات المنظمة</label>
+                
+                <input type="checkbox" name="curse" id="forms" value="forms">
+                <label for="forms">النماذج وحقول الإدخال</label>
+                
+                <textarea name="message" id="message" placeholder="اكتب ما تريد التركيز عليه هذا الأسبوع..." ></textarea>
+                
+                <input type="submit" value="حفظ وإرسال">
+            </form>
+
+</section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 لوحة متابعة المهام والدورات</p>
+    </footer>
+    
+</body>
+</html>
